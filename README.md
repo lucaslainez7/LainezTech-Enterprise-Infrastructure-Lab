@@ -136,3 +136,74 @@ Computer Science | Chicago State University
 
 CompTIA Security+ Certified
 
+## Project Screenshots
+
+### Azure Virtual Machine Deployment
+<img width="1466" height="819" alt="Screenshot 2026-12-25 at 1 11 28 PM" src="https://github.com/user-attachments/assets/32fc121b-8d7d-4de6-bc5a-e7bf8efb924d" />
+
+### Azure Network Configuration
+<img width="1470" height="835" alt="Screenshot 2026-12-25 at 1 13 23 PM" src="https://github.com/user-attachments/assets/bf31d5fc-6d77-4fc3-91f1-f82c9107e30a" />
+
+### Active Directory Administration
+<img width="1470" height="831" alt="Screenshot 2026-12-25 at 1 15 12 PM" src="https://github.com/user-attachments/assets/cb020d57-5e05-4b75-b77c-b730f37cebf6" />
+
+
+<img width="1470" height="832" alt="Screenshot 2026-12-25 at 1 16 08 PM" src="https://github.com/user-attachments/assets/403029ca-0375-4a77-ab5e-9f6f75d5b99f" />
+
+
+
+<img width="1470" height="832" alt="Screenshot 2026-12-25 at 1 16 44 PM" src="https://github.com/user-attachments/assets/9e0b46b8-8245-414a-ba05-0d5a26e231e3" />
+
+
+<img width="1470" height="830" alt="Screenshot 2026-12-25 at 1 17 15 PM" src="https://github.com/user-attachments/assets/5ac671d6-8e7c-4759-86d1-44af3bdf474d" />
+
+
+
+<img width="1470" height="832" alt="Screenshot 2026-12-25 at 1 17 31 PM" src="https://github.com/user-attachments/assets/2c854cd5-1a97-44cb-9872-c7d11814fa2f" />
+
+
+<img width="1463" height="828" alt="Screenshot 2026-12-25 at 1 18 54 PM" src="https://github.com/user-attachments/assets/a8a5f226-7dff-4726-992f-a01f4e001f41" />
+
+
+<img width="1470" height="831" alt="Screenshot 2026-12-25 at 1 18 07 PM" src="https://github.com/user-attachments/assets/c47d6f0d-10fc-43d5-88ec-c507ea39ace0" />
+
+
+
+
+<img width="1470" height="828" alt="Screenshot 2026-12-25 at 1 19 36 PM" src="https://github.com/user-attachments/assets/43e49b70-5838-4502-a7d7-cadd06275b20" />
+
+
+
+### Group Policy Deployment
+<img width="1461" height="824" alt="Screenshot 2026-12-25 at 1 21 11 PM" src="https://github.com/user-attachments/assets/dbb9561b-3a5e-44a4-9386-0f2208bff116" />
+
+
+
+### Security Policy Configuration
+<img width="1470" height="830" alt="Screenshot 2026-12-25 at 1 22 42 PM" src="https://github.com/user-attachments/assets/5894b91d-2b4d-4d66-9ef7-b071c9fa7ab4" />
+
+
+
+
+<img width="1470" height="830" alt="Screenshot 2026-12-25 at 1 23 06 PM" src="https://github.com/user-attachments/assets/db84bdbc-2486-4bb3-86a0-27e0280da863" />
+
+
+
+
+### Domain Membership and Policy Vertification 
+<img width="1470" height="828" alt="Screenshot 2026-12-25 at 1 27 01 PM" src="https://github.com/user-attachments/assets/b09f12d8-0ea6-40df-a218-ebe20c8515bf" />
+<img width="1470" height="830" alt="Screenshot 2026-12-25 at 1 26 03 PM" src="https://github.com/user-attachments/assets/dc6617e5-973f-4d2b-869b-29670a7d2c9e" />
+<img width="1470" height="828" alt="Screenshot 2026-12-25 at 1 23 23 PM" src="https://github.com/user-attachments/assets/b94bc100-c7fb-42d0-9d7a-2f32e397c7c0" />
+
+
+
+
+
+
+
+
+
+
+
+
+
