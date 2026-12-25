@@ -34,6 +34,29 @@ The environment simulates a company with four departments and eight employees, i
 | Subnet | 10.0.0.0/24 |
 | Domain Controller IP | 10.0.0.4 |
 
+
+## Network Architecture
+
+```mermaid
+flowchart TD
+    A[Administrator] --> B[Azure Bastion]
+
+    subgraph Azure[Microsoft Azure]
+        B
+        subgraph VNet[LainezTech-VNet - 10.0.0.0/24]
+            DC[DC01 - 10.0.0.4<br>Active Directory, DNS, GPO and File Shares]
+            M[MEMBER01<br>Windows Server 2025]
+            DC <--> M
+            DC --> IT[IT Department]
+            DC --> HR[Human Resources]
+            DC --> F[Finance Department]
+            DC --> S[Sales Department]
+        end
+        B --> DC
+        B --> M
+    end
+```
+
 ## Active Directory Management
 
 - Deployed and configured Active Directory Domain Services.
